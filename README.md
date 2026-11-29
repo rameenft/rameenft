@@ -40,6 +40,6 @@ You can find me on [LinkedIn](https://www.linkedin.com/in/rameen-faisal/) or rea
 |  |  |
 |---|---|
 | **Languages** | Python, SQL |
-| **Data and Analytics** | pandas, NumPy, SciPy, Matplotlib, Tableau, Power BI, Looker |
-| **LLM and AI Engineering** | Anthropic Claude, Google Gemini, RAG, embedding-based semantic search, sentence-transformers, prompt engineering |
-| **Databases and Infrastructure** | PostgreSQL, MySQL, Snowflake, Git, Jupyter, Linux |
+| **Data and Analytics** | pandas, NumPy, SciPy, Matplotlib |
+| **LLM and AI Engineering** | Knowledge Graphs, RAG, embedding-based semantic search, sentence-transformers, prompt engineering |
+| **Databases and Infrastructure** | Databricks, PostgreSQL, MySQL, Snowflake, Git, Jupyter, Linux |
