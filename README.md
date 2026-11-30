@@ -42,4 +42,4 @@ You can find me on [LinkedIn](https://www.linkedin.com/in/rameen-faisal/) or rea
 | **Languages** | Python, SQL |
 | **Data and Analytics** | pandas, NumPy, SciPy, Matplotlib |
 | **LLM and AI Engineering** | Knowledge Graphs, RAG, embedding-based semantic search, sentence-transformers, prompt engineering |
-| **Databases and Infrastructure** | Databricks, PostgreSQL, MySQL, Snowflake, Git, Jupyter, Linux |
+| **Databases and Infrastructure** | Databricks, PostgreSQL, Snowflake, Git, Jupyter, Linux |
